@@ -1,0 +1,10 @@
+# 统一行尾，避免 Windows / macOS / Linux 之间来回改行
+* text=auto eol=lf
+
+# Windows 批处理必须是 CRLF，否则 cmd 解析异常
+*.bat text eol=crlf
+
+# 二进制资源
+*.png binary
+*.ico binary
+*.exe binary

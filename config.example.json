@@ -1,0 +1,37 @@
+{
+  "_comment": "LY无感翻译 配置样例。复制为 config.json 放在 exe 旁边，或直接改 %APPDATA%/LY无感翻译/config.json。",
+  "api": {
+    "provider": "openai",
+    "endpoint": "https://api.deepseek.com/chat/completions",
+    "api_key": "在这里填你的 API Key",
+    "model": "deepseek-chat",
+    "timeout": 15,
+    "retries": 1,
+    "temperature": 0,
+    "max_chars": 5000,
+    "headers": {},
+    "request": {
+      "_comment": "provider=generic 时生效；body 里 {text} {source} {target} 会被自动替换（text 已做 JSON 转义）",
+      "method": "POST",
+      "body": "{\"text\": \"{text}\", \"source\": \"{source}\", \"target\": \"{target}\"}",
+      "response_path": "data.translated_text"
+    }
+  },
+  "ui": {
+    "always_on_top": true,
+    "auto_translate": true,
+    "debounce_ms": 450,
+    "opacity": 1.0,
+    "width": 470,
+    "height": 366,
+    "tray": true,
+    "show_hint": true,
+    "history_limit": 20
+  },
+  "hotkeys": {
+    "enabled": true,
+    "toggle_window": "Ctrl+Alt+T",
+    "translate": "Ctrl+Alt+Enter",
+    "copy": "Ctrl+Alt+C"
+  }
+}
